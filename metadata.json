@@ -1,0 +1,8 @@
+{
+  "name": "AGRIPULSE",
+  "description": "An intelligent full-cycle farming companion for crop planning, disease diagnosis, and market strategy.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
